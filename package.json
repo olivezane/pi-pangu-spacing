@@ -1,0 +1,19 @@
+{
+  "name": "pi-pangu-spacing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test-spacing.ts test-extension.ts"
+  },
+  "dependencies": {
+    "micromark": "^4.0.3",
+    "micromark-extension-gfm-strikethrough": "^2.1.0",
+    "pangu": "^11.0.0"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}
